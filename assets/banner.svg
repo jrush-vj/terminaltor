@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="terminaltor: your Linux machine as an HDMI screen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#171d3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#37e2d5"/>
+      <stop offset="1" stop-color="#8b7bff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+
+  <!-- source box, cable, capture stick, laptop -->
+  <g fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="74" y="164" width="104" height="52" rx="10"/>
+    <path d="M178 190 C 215 190 215 190 248 190"/>
+    <rect x="248" y="172" width="70" height="36" rx="7"/>
+    <path d="M318 190 L 362 190"/>
+    <rect x="362" y="112" width="206" height="132" rx="12"/>
+    <path d="M338 268 L 592 268"/>
+  </g>
+  <circle cx="98" cy="190" r="5" fill="#37e2d5"/>
+  <path d="M446 154 L 498 178 L 446 202 Z" fill="url(#accent)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="636" y="162" font-size="62" font-weight="700" fill="#f4f6ff">terminal<tspan fill="#37e2d5">tor</tspan></text>
+    <text x="638" y="208" font-size="23" fill="#aab2d5">your Linux machine as an HDMI screen</text>
+    <text x="638" y="258" font-size="21" fill="#8b7bff">$ terminaltor<tspan fill="#37e2d5">  ▌</tspan></text>
+  </g>
+</svg>
